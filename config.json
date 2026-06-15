@@ -1,0 +1,14 @@
+{
+  "Instance": "example",
+  "DefaultScreenConnectQueryString": "c=Unknown&c=&c=&c=&c=&c=&c=&c=",
+  "ScreenConnectDownloadMappings": [
+    {
+      "Pattern": "PC-*",
+      "QueryString": "&c=Staff&c=&c=&c=&c=&c=&c=&c="
+    },
+    {
+      "Pattern": "LAP-*",
+      "QueryString": "&c=Students&c=&c=&c=&c=&c=&c=&c="
+    }
+  ]
+}
