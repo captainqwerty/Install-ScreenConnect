@@ -76,9 +76,10 @@
     Template Version  : 3.0.1
 
 .LINK
-    GitHub Repository : https://github.com/Gen2Training/Install-ScreenConnect
-    Documentation     : https://github.com/Gen2Training/Install-ScreenConnect/blob/main/README.md
-    Change Log        : https://github.com/Gen2Training/Install-ScreenConnect/blob/main/CHANGELOG.md
+    GitHub Repository : https://github.com/captainqwerty/Install-ScreenConnect
+    Documentation     : https://github.com/captainqwerty/Install-ScreenConnect/blob/main/README.md
+    Change Log        : https://github.com/captainqwerty/Install-ScreenConnect/blob/main/CHANGELOG.md
+    
 #>
 
 #-----[ Script Parameters ]-----#

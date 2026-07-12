@@ -7,9 +7,9 @@
   <p>
     Download and install the ScreenConnect client MSI from a URL, config file, or manual instance settings.
     <br />
-    <a href="https://github.com/Gen2Training/Install-ScreenConnect/releases">Releases</a> -
-    <a href="https://github.com/Gen2Training/Install-ScreenConnect/issues">Report Bug</a> -
-    <a href="https://github.com/Gen2Training/Install-ScreenConnect/blob/main/CHANGELOG.md">Change Log</a>
+    <a href="https://github.com/captainqwerty/Install-ScreenConnect/releases">Releases</a> -
+    <a href="https://github.com/captainqwerty/Install-ScreenConnect/issues">Report Bug</a> -
+    <a href="https://github.com/captainqwerty/Install-ScreenConnect/blob/main/CHANGELOG.md">Change Log</a>
   </p>
 </div>
 
